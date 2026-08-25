@@ -1,0 +1,64 @@
+# =========================
+# Gradle
+# =========================
+.gradle/
+build/
+*/build/
+
+# =========================
+# Local configuration
+# =========================
+local.properties
+
+# =========================
+# Android Studio / IntelliJ
+# =========================
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# =========================
+# Kotlin
+# =========================
+.kotlin/
+
+# =========================
+# Android
+# =========================
+.externalNativeBuild/
+.cxx/
+captures/
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+
+# =========================
+# Windows
+# =========================
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Secrets / environment
+# =========================
+.env
+.env.*
+!.env.example
+secrets.properties
+
+# =========================
+# Build / generated files
+# =========================
+*.apk
+*.aab
+*.ipa
+
+# =========================
+# Xcode
+# =========================
+DerivedData/
+xcuserdata/
+*.xcuserstate
